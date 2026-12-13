@@ -3,8 +3,7 @@ from flask import Flask, render_template
 app = Flask(__name__)
 
 PROJECTS = [
-    {"title": "PROJECT 1", "tools": "C", "description": "WHAT IT DOES + ONE PROBLEM YOU SOLVED."},
-    {"title": "PROJECT 2", "tools": "HTML, CSS, JavaScript", "description": "WHAT IT DOES."},
+    {"title": "PROJECT1", "tools": "HTML, CSS, JavaScript and Python", "description": "Show my first page in Chrome."},
 ]
 
 @app.get("/")

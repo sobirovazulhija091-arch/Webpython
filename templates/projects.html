@@ -1,12 +1,21 @@
 {% extends "layout.html" %}
-{% block title %}Projects{% endblock %}
+{% block title %}My Work{% endblock %}
+
 {% block content %}
-    <h1>Projects</h1>
+    <h1>My Work and Projects</h1>
+
+    <p>
+        Welcome to my projects page! Here, you can explore some of the
+        projects I have worked on during my learning journey.
+        Each project represents an opportunity to develop my skills,
+        gain experience, and learn something new.
+    </p>
+
     {% for project in projects %}
         <article>
             <h2>{{ project.title }}</h2>
             <p>{{ project.description }}</p>
-            <p><strong>Tools:</strong> {{ project.tools }}</p>
+            <p><strong>Technologies Used:</strong> {{ project.tools }}</p>
         </article>
     {% endfor %}
 {% endblock %}
