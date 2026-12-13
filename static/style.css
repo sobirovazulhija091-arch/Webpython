@@ -1,0 +1,10 @@
+body { max-width: 42rem; margin: 2rem auto; padding: 0 1rem;
+       font-family: system-ui, sans-serif; line-height: 1.6;
+       background: #fff; color: #172554; }
+body.dark { background: #0f172a; color: #e2e8f0; }
+nav { display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; margin-bottom: 2rem; }
+a { color: #1e40af; }
+body.dark a { color: #93c5fd; }
+button { font: inherit; padding: 0.4rem 0.8rem; border: 0;
+         background: #1e40af; color: #fff; cursor: pointer; }
+article { padding: 1rem 0; border-bottom: 1px solid #cbd5e1; }
